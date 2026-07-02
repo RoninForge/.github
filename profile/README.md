@@ -17,6 +17,7 @@ No install, no account, no upload. Everything runs in your browser.
 - **[BudgetClaw](https://roninforge.org/budgetclaw)** - local spend monitor for Claude Code. Tracks cost per project and git branch, warns before a cap, and kills the process on breach. Reads local telemetry only: zero keys, zero prompts, zero latency added. ([source](https://github.com/RoninForge/budgetclaw))
 - **[Hanko](https://roninforge.org/hanko)** - validate Claude Code plugin manifests before submission. Go CLI and GitHub Action that catches reserved marketplace names, duplicate hooks, path traversal, and schema errors. ([source](https://github.com/RoninForge/hanko))
 - **[Tsuba](https://roninforge.org/tsuba)** - scaffold marketplace-ready Claude Code skills, plugins, hooks, and agents in seconds. Go CLI and GitHub Action. ([source](https://github.com/RoninForge/tsuba))
+- **[Akashi](https://roninforge.org/akashi)** - verify a Model Context Protocol server is alive and conformant, keyless. Go CLI and GitHub Action that probes the registry, GitHub, npm, PyPI, and a capability-only MCP initialize handshake, then reports healthy, degraded, or dead with an embeddable verified badge. ([source](https://github.com/RoninForge/akashi))
 - **[Goei](https://roninforge.org/goei)** - unify your AI provider costs into one dashboard.
 
 ## Tutorials
@@ -35,6 +36,7 @@ Framework-specific rule packs for [Cursor](https://roninforge.org/#plugins): ver
 curl -fsSL https://roninforge.org/get | sh            # BudgetClaw
 curl -fsSL https://roninforge.org/hanko/install.sh | sh
 curl -fsSL https://roninforge.org/tsuba/install.sh | sh
+curl -fsSL https://roninforge.org/akashi/install.sh | sh
 ```
 
 Or via Homebrew:
